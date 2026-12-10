@@ -1,0 +1,27 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #172033; background: #f4f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+.app-shell { min-height: 100vh; }
+.app-header { height: 64px; padding: 0 5vw; display: flex; align-items: center; justify-content: space-between; color: white; background: #162d54; }
+.brand { font-size: 1.15rem; font-weight: 750; }
+.environment { color: #c9d7ef; }
+.page { width: min(1120px, 92vw); margin: 42px auto; }
+h1 { margin: 4px 0; font-size: clamp(2rem, 5vw, 3rem); }
+.eyebrow { color: #3764a4; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.subtitle { margin-top: 8px; color: #58647a; }
+.search-field { display: grid; gap: 8px; max-width: 640px; margin: 28px 0 18px; font-weight: 650; }
+.search-field input { padding: 13px 15px; border: 1px solid #b9c3d2; border-radius: 8px; background: white; }
+.search-field input:focus { outline: 3px solid #b9d3ff; border-color: #3764a4; }
+.summary { color: #58647a; }
+.table-wrap { margin-top: 18px; overflow-x: auto; background: white; border: 1px solid #dce2eb; border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid #edf0f5; white-space: nowrap; }
+th { color: #58647a; font-size: .8rem; text-transform: uppercase; }
+.reference { font-weight: 700; }
+.badge { display: inline-block; padding: 4px 8px; border-radius: 999px; background: #edf0f5; }
+.badge-captured { color: #11643b; background: #dff5e9; }
+.badge-failed { color: #8d2525; background: #fde5e5; }
+.badge-refunded { color: #745614; background: #fff3cd; }
+.empty { padding: 38px; border: 1px dashed #b9c3d2; border-radius: 10px; text-align: center; color: #58647a; }
+@media (max-width: 640px) { .page { margin-top: 24px; } th, td { padding: 11px; } }
